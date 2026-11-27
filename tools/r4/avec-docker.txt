@@ -1,0 +1,14 @@
+Vérification : MongoDB, ACID ou pas ? (linux)
+
+  ok  Docker est installé
+  ok  Votre compte a le droit d'utiliser Docker
+  ok  Docker tourne
+  ok  Docker Compose est là
+  ok  Le port 27031 est libre
+  ok  Le port 27032 est libre
+  ok  Le port 27033 est libre
+  ok  make est installé
+
+  Tout est prêt.
+
+exit=0

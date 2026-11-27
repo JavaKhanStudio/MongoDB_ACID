@@ -1,0 +1,13 @@
+Vérification : MongoDB, ACID ou pas ? (linux)
+
+
+  ✗   Docker n'est pas installé sur cet ordinateur.
+
+      Docker fait tourner la base de données de l'activité dans un conteneur : une petite machine isolée, déjà prête.
+      Installez Docker et démarrez-le, puis relancez la vérification :
+
+          sudo dnf install -y moby-engine docker-compose
+          sudo systemctl enable --now docker
+
+make: *** [Makefile:25: demarrer] Error 1
+exit=2
