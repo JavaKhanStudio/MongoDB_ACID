@@ -19,7 +19,10 @@ aide:
 	@echo "  make arreter    - arrete, conserve les donnees"
 	@echo "  make purger     - arrete et EFFACE les volumes"
 
+# Avant le premier demarrage, installer/verifier.sh (ecrit par ./ficelle activite) dit ce qui manque et comment
+# l'obtenir ; deja demarree, l'activite tient ses ports et n'est pas reverifiee.
 demarrer:
+	@$(COMPOSE) ps -q 2>/dev/null | grep -q . || sh installer/verifier.sh
 	$(COMPOSE) up -d
 	@docker wait acid-rs-init > /dev/null
 	@docker logs acid-rs-init

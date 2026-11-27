@@ -1,0 +1,13 @@
+# La fiche de cette activite pour Ficelle : `./ficelle activite <ce depot>` en tire installer/ (verifier.sh, verifier.ps1, index.html).
+name = "MongoDB, ACID ou pas ?"
+family = "docker"
+lede = "Des démonstrations sur un vrai replica set MongoDB à 3 nœuds. Une quinzaine de minutes la première fois, surtout du téléchargement."
+needs = ["docker.present", "docker.socket", "docker.running", "compose.present",
+         "port.free:27031", "port.free:27032", "port.free:27033", "make.present"]
+
+[dossier]
+url = "https://github.com/JavaKhanStudio/MongoDB_ACID/archive/refs/heads/main.zip"
+
+[demarrer]
+windows = ".\\make demarrer"
+unix = "make demarrer"

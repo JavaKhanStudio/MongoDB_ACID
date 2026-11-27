@@ -20,6 +20,10 @@ make shell       # un mongosh sur le replica set, base tortues : c'est là que s
 Chaque démonstration remet la base `tortues` dans son état de départ : elles se
 jouent dans n'importe quel ordre, autant de fois qu'on veut.
 
+Avant le premier démarrage, `make demarrer` vérifie ce qu'il faut (Docker, Docker
+Compose, `make`, les ports 27031 à 27033) et dit ce qui manque. La page
+[`installer/index.html`](installer/index.html) explique comment l'obtenir.
+
 Sous Windows, voir [la section suivante](#sous-windows).
 
 Sous Podman rootless (Fedora) :
@@ -48,6 +52,9 @@ C'est `make.cmd`, à la racine, qui lance `docker/windows.ps1` : les mêmes
 commandes `docker` que le `Makefile`, cible pour cible, et la démo 8 réécrite en
 PowerShell (elle est en bash dans `scripts/08-rollback.sh`). Il passe outre la
 politique d'exécution de PowerShell, qu'on n'a donc pas à toucher.
+
+S'il manque quelque chose, la page [`installer/index.html`](installer/index.html)
+dit comment l'installer.
 
 Sous macOS, les commandes sont celles de Linux ; `make` vient avec les outils en
 ligne de commande de Xcode (`xcode-select --install`).
