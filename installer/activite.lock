@@ -1,9 +1,9 @@
 # Écrit par ./ficelle activite : ne pas modifier à la main, ni les fichiers de ce dossier.
-ficelle = "3b17081c8e25ac74d17631ad9de1818615163624"
+ficelle = "d0f1424dbd332efd4040f0fb13102a074a98053b"
 catalogue = "b1a3c1b01346"
 
 [files]
 "verifier.sh" = "46cbbc7fccbb72771e3b7c1a92a7028e1f215f19a546b971c7c459f246f76770"
 "verifier.ps1" = "b34c92b150ab461e1eaaf74a700e031064375a67926dc7c0206d25271c852b0e"
 "verifier.cmd" = "441d43eeb9d5d367a914e02dda9daf8631a50992568d1fb737248dcd3472e0be"
-"index.html" = "ebe8f9eca212a381e9349f8baa6463839d35557de7efcc3f8afa65b557b28add"
+"index.html" = "7b20c460b575350baaf4dfeb9d030c95785c296d1c1e53c1ffcaebdac86a4f62"
