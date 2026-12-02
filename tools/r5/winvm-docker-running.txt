@@ -1,0 +1,62 @@
+  MongoDB_ACID@HEAD on winvm/powershell — 1 line(s), real Docker Desktop
+winvm: starting (about 2 min)
+winvm: Docker 29.8.0
+  | licence: evaluation, 19 days left (about 2026-12-21)
+  | os      : Microsoft Version d'évaluation de Windows 11 Entreprise 10.0.26100.0
+  | ps 5.1  : 5.1.26100.1591
+  | autocrlf: true
+  | docker  : 29.8.0 (Docker Desktop, WSL 2)
+  | clone   : C:\Users\eleve\MongoDB_ACID @ main
+  | [1] powershell> .\make demarrer
+  | Vérification : MongoDB, ACID ou pas ? (windows)
+  | 
+  |   ok  Docker est installé
+  |   ok  Docker tourne
+  |   ok  Docker Compose est là
+  |   ok  Le port 27031 est libre
+  |   ok  Le port 27032 est libre
+  |   ok  Le port 27033 est libre
+  | 
+  |   Tout est prêt.
+  | 
+  |  Network mongodb-acid_default Creating 
+  |  Volume mongodb-acid_donnees3 Creating 
+  |  Volume mongodb-acid_donnees1 Creating 
+  |  Volume mongodb-acid_donnees1 Creating 
+  |  Volume mongodb-acid_donnees2 Creating 
+  |  Volume mongodb-acid_donnees2 Creating 
+  |  Network mongodb-acid_default Creating 
+  |  Volume mongodb-acid_donnees3 Creating 
+  |  Volume mongodb-acid_donnees1 Created 
+  |  Volume mongodb-acid_donnees1 Created 
+  |  Volume mongodb-acid_donnees2 Created 
+  |  Volume mongodb-acid_donnees2 Created 
+  |  Volume mongodb-acid_donnees3 Created 
+  |  Volume mongodb-acid_donnees3 Created 
+  |  Network mongodb-acid_default Created 
+  |  Network mongodb-acid_default Created 
+  |  Container acid-mongo3 Creating 
+  |  Container acid-mongo1 Creating 
+  |  Container acid-mongo2 Creating 
+  |  Container acid-mongo3 Created 
+  |  Container acid-mongo1 Created 
+  |  Container acid-mongo2 Created 
+  |  Container acid-rs-init Creating 
+  |  Container acid-rs-init Created 
+  |  Container acid-mongo1 Starting 
+  |  Container acid-mongo2 Starting 
+  |  Container acid-mongo3 Starting 
+  |  Container acid-mongo1 Started 
+  |  Container acid-mongo2 Started 
+  |  Container acid-mongo3 Started 
+  |  Container acid-mongo3 Waiting 
+  |  Container acid-mongo1 Waiting 
+  |  Container acid-mongo2 Waiting 
+  |  Container acid-mongo1 Healthy 
+  |  Container acid-mongo3 Healthy 
+  |  Container acid-mongo2 Healthy 
+  |  Container acid-rs-init Starting 
+  |  Container acid-rs-init Started 
+  | replica set rsTortues pret, primaire = mongo1:27017
+  | [1] exit 0
+  | OS-CHECK: 1 of 1 line(s) exited 0

@@ -1,0 +1,15 @@
+x
+failed to connect to the docker API at npipe:////./pipe/docker_engine; check if the path is correct and if the daemon is running: open //./pipe/docker_engine: Le fichier spécifié est introuvable.
+90ad29a make demarrer sous Windows verifie d'abord ce qui manque (installer/verifier.ps1)
+Vérification : MongoDB, ACID ou pas ? (windows)
+
+  ok  Docker est installé
+
+  X   Docker est installé, mais il ne tourne pas.
+
+      Docker doit être démarré pour lancer les conteneurs de l'activité.
+      Ouvrez Docker Desktop (menu Démarrer, « Docker Desktop ») ou tapez la commande ci-dessous. Attendez que la baleine, près de l'horloge, ne bouge plus, puis relancez la vérification :
+
+          Start-Process "$Env:ProgramFiles\Docker\Docker\Docker Desktop.exe"
+
+EXIT=1
