@@ -60,13 +60,13 @@ function Aide {
 }
 
 function Demarrer {
-    & docker info *> $null
-    if ($LASTEXITCODE -ne 0) {
-        Write-Host ''
-        Write-Host '  Docker ne repond pas. Lancer Docker Desktop, attendre que'
-        Write-Host '  la baleine arrete de clignoter, et recommencer.'
-        Write-Host ''
-        exit 1
+    # Avant le premier demarrage, installer/verifier.ps1 (ecrit par ./ficelle activite) dit ce qui manque et
+    # comment l'obtenir ; deja demarree, l'activite tient ses ports et n'est pas reverifiee.
+    $Tourne = ''
+    if (Get-Command docker -ErrorAction SilentlyContinue) { $Tourne = (& docker @Compose ps -q 2>$null | Out-String).Trim() }
+    if (-not $Tourne) {
+        & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Racine 'installer/verifier.ps1')
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
     }
     Lancer @Compose up -d
     & docker wait acid-rs-init > $null
